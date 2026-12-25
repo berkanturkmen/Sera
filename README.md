@@ -26,9 +26,9 @@ Hizmetlerinizin çalışıp çalışmadığını müşterilerinize tek sayfada g
             <p>Ne zaman başlayıp ne zaman biteceği sayfada görünür.</p>
         </td>
         <td width="50%" valign="top">
-            <img src="ekran/ekran-4.png" width="100%" alt="Hizmet listesi">
-            <h3>Adları Siz Seçersiniz</h3>
-            <p>Hizmetleri müşterinizin tanıdığı adlarla ve istediğiniz sırayla eklersiniz.</p>
+            <img src="ekran/ekran-4.png" width="100%" alt="E-posta aboneliği">
+            <h3>Müşteriye Haber Verir</h3>
+            <p>Abone olan müşteriye kesinti ve bakımlar e-postayla gider.</p>
         </td>
     </tr>
 </table>
@@ -37,20 +37,25 @@ Görüntülerdeki kişiler ve kayıtlar uydurmadır.
 
 ## Kurulum
 
-1. Sağdaki **Releases** (sürümler) bölümünden `Sera-0.1.0.zip` dosyasını indirin.
+1. Sağdaki **Releases** (sürümler) bölümünden `Sera-0.2.0.zip` dosyasını indirin.
 2. WISECP’de **Araçlar → Eklentiler** sayfasını açın, **Yeni Eklenti Yükle** ile bu dosyayı seçin.
 3. Modülü etkinleştirin. Sol menüde **Domatesli** başlığının altında açılır.
 4. WISECP’de **Ayarlar → Otomasyon** sayfasını açın ve zamanlanmış görevlerin çalıştığını denetleyin. Modül bilgilerini bu görevlerle yeniler.
+
+## Güncelleme
+
+Yeni sürüm çıkınca modülün ekranında yazar. Yeni dosyayı aynı yerden, **Yeni Eklenti Yükle** ile yükleyin. Kayıtlarınız ve ayarlarınız yerinde kalır.
 
 ## Başlarken
 
 1. **Hizmetler**’e müşterinizin göreceği adları ekleyin. İsterseniz yoklanacak bir adres de yazın.
 2. **Durum Sayfasını Aç**’a basın ve bağlantıyı müşterilerinizle paylaşın.
-3. Bir sorun çıkınca **Kesinti Duyur**’a basıp tek cümle yazın.
+3. Bir sorun çıkınca **Kesinti Duyur**’a basıp tek cümle yazın. Sayfadan abone olan müşterilere e-postayla da gider.
 
 ## Güvenlik
 
 - Kesintiyi kendiliğinden duyurmaz. Yanıt vermeyen adresi yalnızca size gösterir.
+- E-posta yalnızca kendi isteğiyle abone olan müşteriye gider, müşteri aynı sayfadan ayrılabilir.
 - Durum sayfasında müşteri bilgisi bulunmaz, yalnızca sizin yazdıklarınız görünür.
 - Ayrıntılar: [Gizlilik](PRIVACY.md)
 

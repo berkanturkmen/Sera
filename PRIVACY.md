@@ -8,14 +8,16 @@ Sera, kendi WISECP kurulumunuzun içinde çalışan bir modüldür. Bu sayfa, mo
 
 | Bilgi | Nerede | Ne kadar süre |
 | --- | --- | --- |
-| Eklediğiniz hizmet adları, yoklanacak adresler ve yazdığınız duyurular. Müşteri bilgisi saklamaz. | Kendi WISECP veritabanınızda | Modülü silene kadar |
+| Eklediğiniz hizmet adları, yoklanacak adresler ve yazdığınız duyurular; abone olan müşterinin adı ve e-postası, müşteri ayrılınca silinir. | Kendi WISECP veritabanınızda | Modülü silene kadar |
 | Modülün ayarları | Kendi WISECP veritabanınızda | Modülü silene kadar |
 
 ## Bilgiler Nereye Gider
 
-Yalnızca sizin yazdığınız adreslere. Sera, çalışıp çalışmadığını görmek için bu adreslere dakikada bir istek gönderir.
+Sizin yazdığınız adreslere, çalışıp çalışmadığını görmek için en sık beş dakikada bir istek gönderir. Duyurularınızı, abone olan müşterilere WISECP’nin e-posta ayarlarıyla iletir.
 
-Sera geliştiriciye veya üçüncü bir tarafa bilgi göndermez. İçinde analiz, izleme, reklam veya uzaktan yüklenen kod yoktur. Yazı tipini de kendi içinden yükler.
+Günde bir kez, yeni sürüm çıkıp çıkmadığına GitHub’dan bakar. Bu istekte sizinle veya müşterilerinizle ilgili bilgi bulunmaz. GitHub yalnızca sunucunuzun IP adresini görür.
+
+Sera geliştiriciye bilgi göndermez. İçinde analiz, izleme, reklam veya uzaktan yüklenen kod yoktur. Yazı tipini de kendi içinden yükler.
 
 ## İzinler
 
