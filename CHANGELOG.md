@@ -12,3 +12,4 @@
 ### Düzeltme, 25 Aralık 2026
 
 - “Durum Sayfasını Aç” düğmesi artık müşterilerin gördüğü sayfayı açar.
+- Yoklanan adrese bir saatten uzun süre bakılamadıysa hizmetin yanında yazar.
